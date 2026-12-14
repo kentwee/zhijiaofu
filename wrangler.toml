@@ -1,0 +1,21 @@
+name = "zhijiaofu"
+pages_build_output_dir = "public"
+compatibility_date = "2026-09-21"
+
+[vars]
+# AI 接口：任何兼容 OpenAI 格式的服务都行（填地址和模型名，钥匙用 wrangler secret 放 AI_KEY）
+AI_BASE_URL = "https://api.example.com/v1"
+AI_VISION_MODEL = "your-vision-model"
+AI_TEXT_MODEL = "your-text-model"
+AI_FALLBACK_MODELS = ""
+# 1 = 免口令直接进后台（只适合自己测试）；0 = 要口令
+OPEN_MODE = "0"
+
+[[kv_namespaces]]
+binding = "ZJF"
+id = "填你自己的 KV id"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zhijiaofu"
+database_id = "填你自己的 D1 id"
